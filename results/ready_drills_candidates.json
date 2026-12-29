@@ -1,0 +1,67 @@
+[
+  {
+    "moment": "mf_back_to_goal",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:57:50+00:00",
+    "name": "Protect, Scan, React",
+    "setup": "Place four cones in a 5 metre square. The player starts in the middle with the ball, friend stands 2 metres behind.",
+    "steps": [
+      "Friend jogs toward player's back. Player must shield ball, wait for contact, then set it back to friend.",
+      "Friend moves to block the path. Player must check shoulder, find open space, and turn away from the pressure.",
+      "Friend points to a cone. Player shields, scans, and flicks the ball toward the cone representing the winger."
+    ],
+    "cue": "Watch the friend's hips to see which way they move to press."
+  },
+  {
+    "moment": "mf_break",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:57:49+00:00",
+    "name": "Pass or Drive",
+    "setup": "Place four cones in a 10 by 20 metre grid. The player starts with the ball at one end.",
+    "steps": [
+      "Dribble toward your friend. If they step back, keep driving forward with the ball to pull them out of position.",
+      "Dribble toward your friend. If they shift to block your path, pass the ball to the side where your teammate is.",
+      "Dribble at high speed. If your friend blocks you, pass quickly; if they leave a gap, keep driving through it."
+    ],
+    "cue": "Watch your friend's hips to see if they block or retreat."
+  },
+  {
+    "moment": "mf_protect_lead",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:57:49+00:00",
+    "name": "Game Management Skills",
+    "setup": "Place four cones in a 10 by 10 metre square. One player starts in the middle with the ball.",
+    "steps": [
+      "The friend walks slowly toward the player, who must pass to the friend to simulate keeping possession safely.",
+      "The friend sprints toward the player, who must dribble the ball into the corner cone to relieve pressure.",
+      "The friend stands still, and the player must scan for an open space to pass forward for a goal."
+    ],
+    "cue": "Watch the friend's movement speed to decide if you hold, clear, or attack."
+  },
+  {
+    "moment": "mf_runner",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:57:51+00:00",
+    "name": "Track and Press Transition",
+    "setup": "Place four cones in a 10 by 10 metre square. The player starts in the centre with the ball.",
+    "steps": [
+      "Player dribbles slowly while the friend moves behind them; the player must turn and track the friend's run.",
+      "Player dribbles at match speed; when the friend stops moving, the player stops and presses the ball immediately.",
+      "Friend chooses to either run behind or stand still; player must react instantly to track or press."
+    ],
+    "cue": "Watch the friend's hips to see if they run or stand still."
+  },
+  {
+    "moment": "mf_trigger",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:57:51+00:00",
+    "name": "React to the loose touch",
+    "setup": "Place four cones in a 10 by 10 metre square. One player starts at the top, the other at the bottom.",
+    "steps": [
+      "The friend dribbles slowly toward the edge of the square. You mirror their movement to block the central passing lane.",
+      "The friend takes a heavy touch away from their body. You sprint to press them immediately before they recover control.",
+      "The friend varies between controlled dribbling and heavy touches. You must choose to hold position or press based on their touch."
+    ],
+    "cue": "Watch the distance between the friend and the ball before the next touch."
+  }
+]

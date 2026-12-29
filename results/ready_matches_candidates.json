@@ -1,0 +1,330 @@
+[
+  {
+    "notes": "They pass everything through their number six and always play out from the back. Their defenders back off instead of tackling, and they throw everyone forward when they are losing.",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:54:41+00:00",
+    "plan": {
+      "headline": "Exploit their central obsession and hesitation",
+      "shape": "4-4-2",
+      "press": "middle",
+      "moments": [
+        {
+          "moment": "mf_trigger",
+          "weigh_up": "They play out from the back. A is supported because their defenders are shaky when pressured.",
+          "minute": 12,
+          "us": 0,
+          "them": 0,
+          "story": "The centre-back receives the ball and takes a heavy touch while turning toward his own goal. You watch the ball roll away from his boot.",
+          "look_for": "Are his teammates positioned to support your press?",
+          "best": "A",
+          "why": "They build from the back and show nerves when under immediate pressure.",
+          "if_a": "You strip the ball and get a clear shot on goal.",
+          "if_b": "They quickly recycle to the goalkeeper and reset their shape.",
+          "if_c": "The defender recovers and restarts the build-up sequence."
+        },
+        {
+          "moment": "mf_back_to_goal",
+          "weigh_up": "They pass everything through their number six. C is supported as they focus on the middle.",
+          "minute": 28,
+          "us": 1,
+          "them": 0,
+          "story": "The ball arrives at your feet while a defender leans into your shoulder. You feel his weight as you look for an exit.",
+          "look_for": "Is the wide space behind their narrow midfield empty?",
+          "best": "C",
+          "why": "They concentrate their play through the centre, leaving the flanks vulnerable to quick switches.",
+          "if_a": "The ball lands at your teammate's feet to keep possession.",
+          "if_b": "You lose the ball as the defender anticipates the spin.",
+          "if_c": "The winger finds space to deliver a cross into the box."
+        },
+        {
+          "moment": "mf_runner",
+          "weigh_up": "They pass everything through their number six. B is supported to disrupt their main playmaker.",
+          "minute": 44,
+          "us": 1,
+          "them": 0,
+          "story": "Their number six has the ball with his head up. A teammate makes a run behind you as you scan the pitch.",
+          "look_for": "Does the passer look comfortable under pressure?",
+          "best": "B",
+          "why": "Since everything goes through their number six, stopping him shuts down their entire attack.",
+          "if_a": "The runner gets behind the line for a dangerous pass.",
+          "if_b": "The playmaker panics and plays a wayward ball out of bounds.",
+          "if_c": "You get caught in between and neither mark the runner nor the ball."
+        },
+        {
+          "moment": "mf_break",
+          "weigh_up": "Defenders back off instead of tackling. C is supported because they refuse to commit.",
+          "minute": 67,
+          "us": 2,
+          "them": 0,
+          "story": "You sprint forward with the ball at your feet. Two runners are moving wide, but the defenders keep retreating toward their box.",
+          "look_for": "Will the defenders continue to drop back as you approach?",
+          "best": "C",
+          "why": "Their defenders avoid tackling and back off, allowing you to carry the ball into dangerous areas.",
+          "if_a": "The winger is through on goal with time to shoot.",
+          "if_b": "The striker breaks the line for a simple tap-in.",
+          "if_c": "You reach the edge of the box with an open shooting lane."
+        },
+        {
+          "moment": "mf_protect_lead",
+          "weigh_up": "They throw everyone forward when losing. C is supported as they leave gaps behind.",
+          "minute": 88,
+          "us": 2,
+          "them": 0,
+          "story": "The game is nearly over and their entire team pushes past the halfway line. You have the ball in midfield with open space ahead.",
+          "look_for": "How many defenders are left at the back?",
+          "best": "C",
+          "why": "They overcommit when losing, leaving their back line exposed for a final counter-attack.",
+          "if_a": "The game slows down and you waste time effectively.",
+          "if_b": "They win the ball back and start a quick transition.",
+          "if_c": "You find a teammate behind their high line for a third goal."
+        }
+      ]
+    }
+  },
+  {
+    "notes": "They pass everything through their number six and always play out from the back. Their defenders back off instead of tackling, and they throw everyone forward when they are losing.",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:54:45+00:00",
+    "plan": {
+      "headline": "Exploit their shaky buildup and deep defense",
+      "shape": "4-4-2",
+      "press": "deep",
+      "moments": [
+        {
+          "moment": "mf_trigger",
+          "weigh_up": "They play out from the back. A is best because they are shaky when pressured near their own goal.",
+          "minute": 12,
+          "us": 0,
+          "them": 0,
+          "story": "The center-back miscontrols the pass near the penalty area. He is facing his own goal with his eyes on the keeper. You are closing the distance.",
+          "look_for": "Are their defensive teammates positioned to offer him an immediate passing outlet?",
+          "best": "A",
+          "why": "They rely on playing out from the back so forcing a mistake here disrupts their entire structure early.",
+          "if_a": "You win the ball and have a clear shot on goal.",
+          "if_b": "They easily find an outlet pass to their holding midfielder.",
+          "if_c": "The defender recovers and restarts their possession safely."
+        },
+        {
+          "moment": "mf_runner",
+          "weigh_up": "They pass everything through their number six. B is best to stop their primary playmaker.",
+          "minute": 28,
+          "us": 1,
+          "them": 0,
+          "story": "The opponent number six has the ball deep in their half. A midfielder is darting past you into space behind the line. You are between the ball and the runner.",
+          "look_for": "Does the player on the ball look prepared to play the long ball?",
+          "best": "B",
+          "why": "The number six is their main engine, so stopping his distribution prevents them from building any rhythm.",
+          "if_a": "The runner makes a clean break into the box.",
+          "if_b": "You disrupt the rhythm and force them to turn backwards.",
+          "if_c": "They exploit the gap you left behind the midfield line."
+        },
+        {
+          "moment": "mf_back_to_goal",
+          "weigh_up": "Their defenders back off instead of tackling. C is best because they leave the wings wide open.",
+          "minute": 44,
+          "us": 1,
+          "them": 0,
+          "story": "The ball hits your feet while a defender leans into your shoulder. The middle is crowded with bodies. You feel the weight of their pressure.",
+          "look_for": "Is the winger stretching the pitch on the far side?",
+          "best": "C",
+          "why": "Since they pack the middle and back off, shifting play wide exploits the space they ignore.",
+          "if_a": "You recycle possession but keep them in their defensive block.",
+          "if_b": "The defender steps in and you lose the ball under pressure.",
+          "if_c": "The ball reaches the flank with space to cross."
+        },
+        {
+          "moment": "mf_break",
+          "weigh_up": "Their defenders back off instead of tackling. C is best because they retreat rather than engaging.",
+          "minute": 67,
+          "us": 2,
+          "them": 0,
+          "story": "You are driving forward with the ball. Two teammates are alongside you, but the defenders are retreating toward their own box. Nobody is stepping up to meet you.",
+          "look_for": "Are the defenders committing to a tackle or continuing their retreat?",
+          "best": "C",
+          "why": "Their tendency to back off rather than tackle invites you to carry the ball deep into their territory.",
+          "if_a": "The winger is blocked by their fullback.",
+          "if_b": "The striker is caught offside by their dropping line.",
+          "if_c": "You continue to gain ground until you reach the edge of the box."
+        },
+        {
+          "moment": "mf_protect_lead",
+          "weigh_up": "They throw everyone forward when they are losing. C is best because they leave few at the back.",
+          "minute": 88,
+          "us": 2,
+          "them": 0,
+          "story": "The clock is ticking down and they have pushed every player into your half. You have the ball in midfield with vast empty space ahead of you.",
+          "look_for": "How many defenders are actually covering their own half?",
+          "best": "C",
+          "why": "They commit everyone forward while losing, which leaves them extremely vulnerable to a quick counterattack.",
+          "if_a": "You keep the ball safely but remain under pressure.",
+          "if_b": "The ball is intercepted and you invite more pressure.",
+          "if_c": "A fast break ends in a one-on-one with their keeper."
+        }
+      ]
+    }
+  },
+  {
+    "notes": "They pass everything through their number six and always play out from the back. Their defenders back off instead of tackling, and they throw everyone forward when they are losing.",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:54:49+00:00",
+    "plan": {
+      "headline": "Exploit their deep defensive line",
+      "shape": "4-4-2",
+      "press": "deep",
+      "moments": [
+        {
+          "moment": "mf_trigger",
+          "weigh_up": "They always play out from the back. The loose touch invites pressure. Supports A.",
+          "minute": 12,
+          "us": 0,
+          "them": 0,
+          "story": "The centre-back takes a heavy touch right in front of the penalty area. He is isolated from his teammates while looking for an outlet. You stare at his back as the ball sits still for a split second.",
+          "look_for": "Who is supporting their centre-back in the build-up?",
+          "best": "A",
+          "why": "Since they always play out from the back, catching them early near their own goal forces a mistake while they are still in their defensive shape.",
+          "if_a": "The ball spills loose and you have a clear shot on goal.",
+          "if_b": "They easily pass around your pressure to their number six.",
+          "if_c": "The defender recovers and finds an easy pass to the flank."
+        },
+        {
+          "moment": "mf_back_to_goal",
+          "weigh_up": "They pass everything through their number six. Squeezing the middle is their priority. Supports C.",
+          "minute": 28,
+          "us": 1,
+          "them": 0,
+          "story": "The ball arrives at your feet while their midfielder pushes tight onto your shoulder. The central space is completely locked down by their defensive block. You feel the weight of his presence behind you.",
+          "look_for": "Are the wide areas left exposed by their narrow block?",
+          "best": "C",
+          "why": "They funnel everything through their number six, which means they leave the flanks vulnerable whenever they congest the center.",
+          "if_a": "The marker wins the ball before you can turn.",
+          "if_b": "You spin into traffic and lose possession immediately.",
+          "if_c": "The ball finds your winger who has acres of space."
+        },
+        {
+          "moment": "mf_break",
+          "weigh_up": "Their defenders back off instead of tackling. This space invites a direct run. Supports C.",
+          "minute": 44,
+          "us": 1,
+          "them": 0,
+          "story": "You carry the ball into the final third with two runners flanking you. Their defenders retreat toward the goal line without engaging. You look up and see the gap opening between their retreating lines.",
+          "look_for": "Which defender is backing off the fastest?",
+          "best": "C",
+          "why": "Since their defenders consistently back off rather than tackling, driving directly at them prevents them from setting their defensive line.",
+          "if_a": "The pass is intercepted by a narrow fullback.",
+          "if_b": "The striker is caught offside by the deep line.",
+          "if_c": "You draw the defenders in and create a high-percentage shooting chance."
+        },
+        {
+          "moment": "mf_runner",
+          "weigh_up": "They pass everything through their number six. Keeping the center secure is vital. Supports C.",
+          "minute": 67,
+          "us": 2,
+          "them": 0,
+          "story": "Their number six pivots on the ball while a teammate sprints past you into the box. The center of the pitch is crowded with their movement. You stand between the passer and the goal.",
+          "look_for": "Can your defender handle the runner while you hold the center?",
+          "best": "C",
+          "why": "Because they funnel their entire attack through their number six, you must deny that central passing lane above all else.",
+          "if_a": "You leave the middle open and the number six shoots.",
+          "if_b": "The passer easily beats your press with a quick shift.",
+          "if_c": "You block the central pass and the runner loses their rhythm."
+        },
+        {
+          "moment": "mf_protect_lead",
+          "weigh_up": "They throw everyone forward when losing. This leaves them short at the back. Supports C.",
+          "minute": 88,
+          "us": 2,
+          "them": 0,
+          "story": "They have committed almost every player into your half to find an equalizer. Only two defenders remain deep in their own territory. The ball rolls toward you in open space.",
+          "look_for": "How many defenders are left covering their goal?",
+          "best": "C",
+          "why": "They panic and throw everyone forward when losing, which creates the perfect environment to exploit their lack of defensive coverage.",
+          "if_a": "You recycle possession and kill the clock safely.",
+          "if_b": "The ball is cleared into touch and they regroup.",
+          "if_c": "A quick vertical pass leads to a one-on-one with their keeper."
+        }
+      ]
+    }
+  },
+  {
+    "notes": "They pass everything through their number six and always play out from the back. Their defenders back off instead of tackling, and they throw everyone forward when they are losing.",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:55:29+00:00",
+    "plan": {
+      "headline": "Exploit their deep defensive retreat",
+      "shape": "4-4-2",
+      "press": "deep",
+      "moments": [
+        {
+          "moment": "mf_trigger",
+          "weigh_up": "They play out from the back. This supports B to block the path to their number six.",
+          "minute": 12,
+          "us": 0,
+          "them": 0,
+          "story": "Their central defender takes a heavy touch near the edge of their box. He looks for a teammate in the center circle to start the play. You stand between him and the middle of the pitch.",
+          "look_for": "Is their number six finding space to receive the ball?",
+          "best": "B",
+          "why": "They rely on their holding midfielder to build everything. Cutting that passing lane forces them into uncomfortable long balls.",
+          "if_a": "You might get caught out if they bypass the press easily.",
+          "if_b": "They are forced to look for an alternative outlet under pressure.",
+          "if_c": "They will comfortably build their attack through the center."
+        },
+        {
+          "moment": "mf_back_to_goal",
+          "weigh_up": "Their defenders back off instead of tackling. This supports C to use the space left behind.",
+          "minute": 28,
+          "us": 1,
+          "them": 0,
+          "story": "The ball comes into your feet with a defender tight on your back. The center is crowded, but both your wide players are drifting into space. You control the ball with your body between the opponent and the goal.",
+          "look_for": "How much space do their fullbacks leave on the flanks?",
+          "best": "C",
+          "why": "Since their defenders sit deep and narrow, the wide areas become the most dangerous places to transition the attack.",
+          "if_a": "The move slows down as you recycle possession backward.",
+          "if_b": "You risk losing the ball if the defender anticipates the spin.",
+          "if_c": "The winger receives the ball in space to cross or drive inside."
+        },
+        {
+          "moment": "mf_break",
+          "weigh_up": "Their defenders back off instead of tackling. This supports C to keep driving forward.",
+          "minute": 44,
+          "us": 1,
+          "them": 0,
+          "story": "You carry the ball into the final third. Three defenders are retreating toward their goal but none of them step up to meet you. Runners are moving on either side of you.",
+          "look_for": "Are the defenders committing to a tackle or backing away?",
+          "best": "C",
+          "why": "Their habit of backing off provides you the space to carry the ball closer to their goal without being challenged.",
+          "if_a": "You pass the ball but lose the ability to commit the center backs.",
+          "if_b": "The strikers run into an offside position if the line is not high.",
+          "if_c": "You continue to drag their defense back and create a clear shooting chance."
+        },
+        {
+          "moment": "mf_runner",
+          "weigh_up": "They pass everything through their number six. This supports C to maintain defensive structure.",
+          "minute": 67,
+          "us": 2,
+          "them": 0,
+          "story": "Their playmaker has the ball and a teammate sprints past you into the box. You are positioned in the center, watching the play unfold.",
+          "look_for": "Is the playmaker looking to release the runner immediately?",
+          "best": "C",
+          "why": "Staying in the middle prevents them from playing through their primary outlet, leaving the runner for the defensive line to handle.",
+          "if_a": "You lose your position in the middle and open a lane for their playmaker.",
+          "if_b": "The playmaker easily slips a pass past you to the runner.",
+          "if_c": "The passing lane to the center remains blocked while the runner is covered."
+        },
+        {
+          "moment": "mf_protect_lead",
+          "weigh_up": "They throw everyone forward when losing. This supports C to look for the second goal.",
+          "minute": 88,
+          "us": 2,
+          "them": 0,
+          "story": "They have pushed their entire team into your half. The ball drops to you with the pitch wide open ahead. There are only two defenders left back.",
+          "look_for": "Where are their last two defenders positioned?",
+          "best": "C",
+          "why": "They commit too many bodies forward when chasing a game, leaving them incredibly vulnerable to a quick counter-attack.",
+          "if_a": "You retain the ball safely but pass up a chance to kill the game.",
+          "if_b": "The ball is cleared into the corner where they have enough numbers to recover.",
+          "if_c": "You break into the open space for a high-probability scoring opportunity."
+        }
+      ]
+    }
+  }
+]

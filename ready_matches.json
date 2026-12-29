@@ -1,0 +1,284 @@
+[
+  {
+    "opponent": "Eastmoor",
+    "position": "Midfielder",
+    "notes": "They press very high, their centre-backs are slow and they tire after an hour.",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-24T12:44:13+00:00",
+    "plan": {
+      "headline": "High press against a tired back line",
+      "shape": "4-4-2",
+      "press": "high",
+      "moments": [
+        {
+          "moment": "mf_trigger",
+          "weigh_up": "They are shaky under pressure, but they do not play long balls often.",
+          "minute": 12,
+          "us": 0,
+          "them": 0,
+          "story": "Their central defender miscontrols the ball while turning. He looks panicked as he tries to recover his balance. You are five yards away.",
+          "look_for": "Is the nearest support player ready to help you trap him",
+          "best": "A",
+          "why": "They are shaky on the ball, making a high press effective to force an error.",
+          "if_a": "You win the ball high and create a clear scoring chance.",
+          "if_b": "They pass around you and find space in the center.",
+          "if_c": "They retain possession and continue their high press."
+        },
+        {
+          "moment": "mf_runner",
+          "weigh_up": "Their midfielders are active, but they do not rely on early long passes.",
+          "minute": 28,
+          "us": 1,
+          "them": 0,
+          "story": "The ball is at their feet near the center circle. An opponent is sprinting past you into the space behind.",
+          "look_for": "Who is currently covering the space left by your movement",
+          "best": "C",
+          "why": "Holding the middle neutralizes their central buildup while your teammate covers the run.",
+          "if_a": "You stay with your man but open up a passing lane.",
+          "if_b": "The passer easily bypasses you to find the runner.",
+          "if_c": "You block the dangerous central channel and force them sideways."
+        },
+        {
+          "moment": "mf_break",
+          "weigh_up": "Their centre-backs are slow, though they currently maintain a narrow defensive shape.",
+          "minute": 44,
+          "us": 1,
+          "them": 0,
+          "story": "You carry the ball forward with two teammates alongside you. Their defenders are retreating slowly toward their own goal.",
+          "look_for": "How far have the slow defenders dropped from their line",
+          "best": "B",
+          "why": "Their slow centre-backs struggle to recover when the ball is played behind their line.",
+          "if_a": "The winger gets into a wide crossing position.",
+          "if_b": "The striker beats the slow line for a one-on-one.",
+          "if_c": "The defenders catch you as you run into a dead end."
+        },
+        {
+          "moment": "mf_back_to_goal",
+          "weigh_up": "The marker is tight, but he is quick to turn.",
+          "minute": 55,
+          "us": 2,
+          "them": 0,
+          "story": "The pass hits your feet. An opponent is leaning hard into your back.",
+          "look_for": "Where is the nearest teammate facing the goal",
+          "best": "A",
+          "why": "The marker is tight, making a quick set the safest way to maintain rhythm.",
+          "if_a": "The ball moves quickly and keeps the momentum going.",
+          "if_b": "You lose the ball because the marker is too quick.",
+          "if_c": "The pass is intercepted by their compact midfield block."
+        },
+        {
+          "moment": "mf_protect_lead",
+          "weigh_up": "They are tired now, but they still chase aggressively.",
+          "minute": 78,
+          "us": 2,
+          "them": 0,
+          "story": "Their players are moving slower now. You have the ball in midfield and their players are closing you down individually.",
+          "look_for": "Which midfielder is losing his energy fastest",
+          "best": "A",
+          "why": "They tire after an hour and will fail to cover space if you pass around them.",
+          "if_a": "You frustrate them and burn more of their remaining time.",
+          "if_b": "You lose possession under pressure near the corner flag.",
+          "if_c": "You find a gap but leave yourself exposed on the counter."
+        }
+      ]
+    }
+  },
+  {
+    "opponent": "Stonevale",
+    "position": "Midfielder",
+    "notes": "They sit deep with five at the back and hit long balls to one quick striker.",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-24T12:47:26+00:00",
+    "plan": {
+      "headline": "Break down the deep five man block",
+      "shape": "5-3-2",
+      "press": "deep",
+      "moments": [
+        {
+          "moment": "mf_trigger",
+          "weigh_up": "They sit deep. Their centre-back takes a loose touch. Option C is supported because they want to bypass us with long balls.",
+          "minute": 12,
+          "us": 0,
+          "them": 0,
+          "story": "The centre-back takes a heavy touch while looking for a long option. You see him hesitate with his back to the play.",
+          "look_for": "Do they have space behind you for a long ball?",
+          "best": "C",
+          "why": "They rely on long balls to their striker. Chasing the defender leaves the space behind you open for their counter attack.",
+          "if_a": "You might get caught out of position when they launch the ball long.",
+          "if_b": "They will simply bypass you with an aerial pass.",
+          "if_c": "You stay solid and prevent them from playing over the top."
+        },
+        {
+          "moment": "mf_back_to_goal",
+          "weigh_up": "They sit deep with five at the back. Option C is supported because they pack the central zone tightly.",
+          "minute": 28,
+          "us": 0,
+          "them": 0,
+          "story": "The ball arrives at your feet with a defender tight on your back. You feel the pressure coming from the center of their wall.",
+          "look_for": "Are their wing-backs pulled out of position?",
+          "best": "C",
+          "why": "Their five man block is congested in the middle. Moving the ball to the flanks forces them to stretch their defensive line.",
+          "if_a": "The defender reads the pass and intercepts it instantly.",
+          "if_b": "You get crowded out by the numbers they have in the middle.",
+          "if_c": "You open up the field and force them to shift their block."
+        },
+        {
+          "moment": "mf_runner",
+          "weigh_up": "They sit deep and hit long balls. Option A is supported as they look to reach their striker early.",
+          "minute": 44,
+          "us": 1,
+          "them": 0,
+          "story": "The opponent midfielder prepares to strike the ball long towards the front. A striker is already sprinting into the gap behind your defense.",
+          "look_for": "Does the striker have a head start on your defense?",
+          "best": "A",
+          "why": "They consistently seek out their quick striker with direct balls, making it vital to track these runs immediately.",
+          "if_a": "You neutralize the immediate threat to your goal.",
+          "if_b": "They bypass you easily and find the striker in space.",
+          "if_c": "The striker exploits the empty space behind you."
+        },
+        {
+          "moment": "mf_break",
+          "weigh_up": "They sit deep with five. Option A is supported as their narrow shape leaves the wide areas open.",
+          "minute": 62,
+          "us": 1,
+          "them": 0,
+          "story": "You carry the ball into the open space with two teammates making parallel runs. Their three central defenders are clustered together.",
+          "look_for": "How much room do your wingers have?",
+          "best": "A",
+          "why": "Their five-man defensive unit is clustered in the middle, leaving the wide channels vulnerable on a quick transition.",
+          "if_a": "You exploit the gap left by their narrow defensive line.",
+          "if_b": "The crowded middle stops your progress immediately.",
+          "if_c": "They collapse on you and regain possession."
+        },
+        {
+          "moment": "mf_protect_lead",
+          "weigh_up": "They sit deep. Option B is supported because they pack the middle and wait for mistakes.",
+          "minute": 88,
+          "us": 1,
+          "them": 0,
+          "story": "The clock is running down as you look for an option to keep the ball away from their area. They are waiting for you to force a pass through their middle.",
+          "look_for": "Are they looking for a turnover in the center?",
+          "best": "B",
+          "why": "Playing into the corner avoids their dense central block and wastes time while they are forced to defend away from our goal.",
+          "if_a": "They win the ball in the middle and launch a counter.",
+          "if_b": "You safely run the clock down in their half.",
+          "if_c": "You risk losing possession in a dangerous area."
+        }
+      ]
+    }
+  },
+  {
+    "opponent": "Castle Park",
+    "position": "Midfielder",
+    "notes": "They pass everything through their number six and always play out from the back. Their defenders back off instead of tackling, and they throw everyone forward when they are losing.",
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:54:45+00:00",
+    "plan": {
+      "headline": "Exploit their shaky buildup and deep defense",
+      "shape": "4-4-2",
+      "press": "deep",
+      "moments": [
+        {
+          "moment": "mf_trigger",
+          "weigh_up": "They play out from the back. A is best because they are shaky when pressured near their own goal.",
+          "minute": 12,
+          "us": 0,
+          "them": 0,
+          "story": "The center-back miscontrols the pass near the penalty area. He is facing his own goal with his eyes on the keeper. You are closing the distance.",
+          "look_for": "Are their defensive teammates positioned to offer him an immediate passing outlet?",
+          "best": "A",
+          "why": "They rely on playing out from the back so forcing a mistake here disrupts their entire structure early.",
+          "if_a": "You win the ball and have a clear shot on goal.",
+          "if_b": "They easily find an outlet pass to their holding midfielder.",
+          "if_c": "The defender recovers and restarts their possession safely."
+        },
+        {
+          "moment": "mf_runner",
+          "weigh_up": "They pass everything through their number six. B is best to stop their primary playmaker.",
+          "minute": 28,
+          "us": 1,
+          "them": 0,
+          "story": "The opponent number six has the ball deep in their half. A midfielder is darting past you into space behind the line. You are between the ball and the runner.",
+          "look_for": "Does the player on the ball look prepared to play the long ball?",
+          "best": "B",
+          "why": "The number six is their main engine, so stopping his distribution prevents them from building any rhythm.",
+          "if_a": "The runner makes a clean break into the box.",
+          "if_b": "You disrupt the rhythm and force them to turn backwards.",
+          "if_c": "They exploit the gap you left behind the midfield line."
+        },
+        {
+          "moment": "mf_back_to_goal",
+          "weigh_up": "Their defenders back off instead of tackling. C is best because they leave the wings wide open.",
+          "minute": 44,
+          "us": 1,
+          "them": 0,
+          "story": "The ball hits your feet while a defender leans into your shoulder. The middle is crowded with bodies. You feel the weight of their pressure.",
+          "look_for": "Is the winger stretching the pitch on the far side?",
+          "best": "C",
+          "why": "Since they pack the middle and back off, shifting play wide exploits the space they ignore.",
+          "if_a": "You recycle possession but keep them in their defensive block.",
+          "if_b": "The defender steps in and you lose the ball under pressure.",
+          "if_c": "The ball reaches the flank with space to cross."
+        },
+        {
+          "moment": "mf_break",
+          "weigh_up": "Their defenders back off instead of tackling. C is best because they retreat rather than engaging.",
+          "minute": 67,
+          "us": 2,
+          "them": 0,
+          "story": "You are driving forward with the ball. Two teammates are alongside you, but the defenders are retreating toward their own box. Nobody is stepping up to meet you.",
+          "look_for": "Are the defenders committing to a tackle or continuing their retreat?",
+          "best": "C",
+          "why": "Their tendency to back off rather than tackle invites you to carry the ball deep into their territory.",
+          "if_a": "The winger is blocked by their fullback.",
+          "if_b": "The striker is caught offside by their dropping line.",
+          "if_c": "You continue to gain ground until you reach the edge of the box."
+        },
+        {
+          "moment": "mf_protect_lead",
+          "weigh_up": "They throw everyone forward when they are losing. C is best because they leave few at the back.",
+          "minute": 88,
+          "us": 2,
+          "them": 0,
+          "story": "The clock is ticking down and they have pushed every player into your half. You have the ball in midfield with vast empty space ahead of you.",
+          "look_for": "How many defenders are actually covering their own half?",
+          "best": "C",
+          "why": "They commit everyone forward while losing, which leaves them extremely vulnerable to a quick counterattack.",
+          "if_a": "You keep the ball safely but remain under pressure.",
+          "if_b": "The ball is intercepted and you invite more pressure.",
+          "if_c": "A fast break ends in a one-on-one with their keeper."
+        }
+      ]
+    },
+    "ends": {
+      "mf_back_to_goal": {
+        "a": [
+          "+",
+          "Safe, but it goes nowhere."
+        ]
+      },
+      "mf_protect_lead": {
+        "a": [
+          "+",
+          "Safe, but still under pressure."
+        ]
+      },
+      "mf_runner": {
+        "a": [
+          "!",
+          null
+        ]
+      },
+      "mf_break": {
+        "a": [
+          "!",
+          null
+        ],
+        "b": [
+          "!",
+          null
+        ]
+      }
+    }
+  }
+]

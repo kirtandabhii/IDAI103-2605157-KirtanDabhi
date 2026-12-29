@@ -1,0 +1,10 @@
+[server]
+enableStaticServing = true
+
+[theme]
+base = "dark"
+primaryColor = "#C5305E"
+backgroundColor = "#0F1012"
+secondaryBackgroundColor = "#191B1E"
+textColor = "#F1F4F2"
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wdth%2Cwght@62..125%2C400..900&display=swap, Arial, sans-serif"

@@ -1,0 +1,13 @@
+experiment,feature,athlete,version,temperature,top_p,repeat,model,time,seconds,tokens,error,names_position,covers_every_injury,lines_to_review,words,human_score_1_to_5,human_comment
+sampling,tactics,midfielder,v2,0.2,0.95,0,gemini-3.1-flash-lite,2026-12-24T12:22:46+00:00,2.86,1091,,True,,1,498,,
+sampling,tactics,midfielder,v2,0.2,0.95,1,gemini-3.1-flash-lite,2026-12-24T12:22:46+00:00,3.54,1065,,True,,1,466,,
+sampling,tactics,midfielder,v2,0.2,0.95,2,gemini-3.1-flash-lite,2026-12-24T12:22:48+00:00,5.31,1067,,True,,1,476,,
+sampling,tactics,midfielder,v2,0.9,0.95,0,gemini-3.1-flash-lite,2026-12-24T12:22:51+00:00,4.91,1115,,True,,1,468,,
+sampling,tactics,midfielder,v2,0.9,0.95,1,gemini-3.1-flash-lite,2026-12-24T12:22:54+00:00,5.58,1151,,True,,0,521,,
+sampling,tactics,midfielder,v2,0.9,0.95,3,gemini-3.1-flash-lite,2026-12-24T12:22:59+00:00,5.6,1155,,True,,1,492,,
+sampling,tactics,midfielder,v2,0.9,0.95,2,gemini-3.1-flash-lite,2026-12-24T12:23:08+00:00,17.02,1124,,True,,1,495,,
+sampling,tactics,midfielder,v2,0.2,0.95,3,gemini-3.1-flash-lite,2026-12-24T12:23:11+00:00,25.89,1066,,True,,1,454,,
+sampling,tactics,midfielder,v2,0.9,0.3,1,gemini-3.1-flash-lite,2026-12-24T12:23:12+00:00,6.42,1079,,True,,1,474,,
+sampling,tactics,midfielder,v2,0.9,0.3,2,gemini-3.1-flash-lite,2026-12-24T12:23:13+00:00,5.09,1090,,True,,0,487,,
+sampling,tactics,midfielder,v2,0.9,0.3,3,gemini-3.1-flash-lite,2026-12-24T12:23:14+00:00,2.62,1090,,True,,0,487,,
+sampling,tactics,midfielder,v2,0.9,0.3,0,gemini-3.1-flash-lite,2026-12-24T12:27:26+00:00,3.88,1063,,True,,1,475,,

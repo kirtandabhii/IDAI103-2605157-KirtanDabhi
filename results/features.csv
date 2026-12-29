@@ -1,0 +1,11 @@
+experiment,feature,athlete,version,temperature,top_p,repeat,model,time,seconds,tokens,error,names_position,covers_every_injury,lines_to_review,words,human_score_1_to_5,human_comment
+features,tactics,guard,v2,0.7,0.95,0,gemini-3.1-flash-lite,2026-12-24T12:25:15+00:00,3.72,1191,,True,True,1,528,,
+features,recovery,bowler,v2,0.2,0.8,0,gemini-3.1-flash-lite,2026-12-24T12:25:15+00:00,4.44,1128,,True,True,0,319,,
+features,workout,bowler,v2,0.3,0.9,0,gemini-3.1-flash-lite,2026-12-24T12:25:16+00:00,5.04,1224,,True,True,0,481,,
+features,countdown,bowler,v2,0.4,0.9,0,gemini-3.1-flash-lite,2026-12-24T12:25:19+00:00,3.22,1170,,True,True,0,401,,
+features,warmup,sprinter,v2,0.3,0.9,0,gemini-3.1-flash-lite,2026-12-24T12:25:23+00:00,7.87,1160,,True,True,0,491,,
+features,mindset,midfielder,v2,0.8,0.95,0,gemini-3.1-flash-lite,2026-12-24T12:25:25+00:00,5.9,979,,True,,0,372,,
+features,hydration,guard,v2,0.3,0.9,0,gemini-3.1-flash-lite,2026-12-24T12:25:26+00:00,2.99,1033,,True,True,2,434,,
+features,nokit,sprinter,v2,0.6,0.95,0,gemini-3.1-flash-lite,2026-12-24T12:25:29+00:00,2.95,1154,,True,True,0,441,,
+features,decisions,keeper,v2,0.8,0.95,0,gemini-3.1-flash-lite,2026-12-24T12:25:30+00:00,5.15,1280,,True,,0,572,,
+features,nutrition,guard,v2,0.6,0.95,0,gemini-3.1-flash-lite,2026-12-24T12:26:37+00:00,82.05,1217,,True,True,1,404,,

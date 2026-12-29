@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "description": "Builds the CoachBot screens. Only needed if you change frontend/src. The built files are in static.",
+  "scripts": {
+    "build": "esbuild frontend/src/app.js --bundle --minify --format=esm --target=es2022 --loader:.bin=binary --loader:.webp=dataurl --legal-comments=eof --outfile=static/app.js && esbuild frontend/src/app.css --minify --outfile=static/app.css",
+    "athlete": "node frontend/tools/bake-athlete.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "0.188.0"
+  }
+}

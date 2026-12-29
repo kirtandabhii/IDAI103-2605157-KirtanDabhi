@@ -1,0 +1,67 @@
+{
+  "mf_back_to_goal": {
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:57:50+00:00",
+    "name": "Check, then choose",
+    "setup": "Mark a 5 by 5 metre square. Your friend stands two metres behind you and rolls the ball past you to start.",
+    "steps": [
+      "Your friend stays close behind you. Reach the ball, feel them, and pass it back first time.",
+      "Your friend stands off. Check your shoulder, see the space, and turn out of the square.",
+      "Your friend chooses to stay close or stand off. Look before you touch the ball, then pass back or turn."
+    ],
+    "cue": "Watch the friend's hips to see which way they move to press.",
+    "edited": true
+  },
+  "mf_break": {
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:57:49+00:00",
+    "name": "Pass or drive",
+    "setup": "Mark a 10 by 20 metre strip, with a small gate of cones on each long side. You start with the ball at one end.",
+    "steps": [
+      "Dribble at your friend. If they step back, keep driving until you reach the far end.",
+      "Dribble at your friend. If they come to you, pass through one of the side gates before they reach you.",
+      "Go at full speed. Your friend chooses to back off or come to you. Drive or pass."
+    ],
+    "cue": "Watch your friend's hips to see if they block or retreat.",
+    "edited": true
+  },
+  "mf_protect_lead": {
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:57:49+00:00",
+    "name": "Keep it, or kill it",
+    "setup": "Mark a 10 by 10 metre square. You start in the middle with the ball. Your friend starts on the edge.",
+    "steps": [
+      "Your friend walks at you. Keep the ball moving and stay in the square for ten seconds.",
+      "Your friend sprints at you. Take it to a corner and put your body between them and the ball.",
+      "Your friend chooses to walk, sprint or stand still. If they stand still, turn and dribble out past them."
+    ],
+    "cue": "Watch the friend's movement speed to decide if you hold, clear, or attack.",
+    "edited": true
+  },
+  "mf_runner": {
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:57:51+00:00",
+    "name": "Ball or runner?",
+    "setup": "Mark a 10 by 10 metre square. Your friend has the ball on one side. You stand in the middle without it.",
+    "steps": [
+      "Your friend dribbles slowly. Stay between them and the far side, and look over both shoulders every two steps.",
+      "Your friend passes into space and runs past you. Turn and get to the ball before they do.",
+      "Your friend chooses: dribble at you, or pass and run. Press the dribble, track the run."
+    ],
+    "cue": "Watch your friend's head. It goes down just before they pass.",
+    "edited": true
+  },
+  "mf_trigger": {
+    "model": "gemini-3.1-flash-lite",
+    "written": "2026-12-29T03:57:51+00:00",
+    "name": "Pounce on the bad touch",
+    "setup": "Place four cones in a 10 by 10 metre square. One player starts at the top, the other at the bottom.",
+    "steps": [
+      "The friend dribbles slowly toward the edge of the square. You mirror their movement to block the central passing lane.",
+      "The friend takes a heavy touch away from their body. You sprint to press them immediately before they recover control.",
+      "The friend varies between controlled dribbling and heavy touches. You must choose to hold position or press based on their touch."
+    ],
+    "cue": "Watch the distance between the friend and the ball before the next touch.",
+    "edited": true
+  }
+}
