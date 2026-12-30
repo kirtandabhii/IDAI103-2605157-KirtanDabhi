@@ -342,7 +342,7 @@ The screens are already built in `static`. To change them, edit `frontend/src`, 
 
 To deploy, connect the repository to Streamlit Community Cloud, choose `app.py` and Python 3.12, and add `GEMINI_API_KEY` under Secrets.
 
-**On github.io:** https://kirtandabhii.github.io/coachbot-ai/ has the same screens. GitHub Pages only serves files, so it cannot run Streamlit or keep a key secret. There, [Pyodide](https://pyodide.org) runs the same Python rules in the visitor's browser, and each visitor connects their own Gemini key. The key stays in their tab and is sent only to Google. The three ready opponents need no key. `npm run web` builds this version into `_site`, which is published on the `gh-pages` branch.
+**On github.io:** https://kirtandabhii.github.io/IDAI103-2605157-KirtanDabhi/ has the same screens. GitHub Pages only serves files, so it cannot run Streamlit or keep a key secret. There, [Pyodide](https://pyodide.org) runs the same Python rules in the visitor's browser, and each visitor connects their own Gemini key. The key stays in their tab and is sent only to Google. The three ready opponents need no key. `npm run web` builds this version into `_site`, which is published on the `gh-pages` branch.
 
 ## 9. Limits and reflection
 
