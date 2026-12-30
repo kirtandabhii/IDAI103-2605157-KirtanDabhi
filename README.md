@@ -322,9 +322,13 @@ Faults that remain:
 
 ## 7. Screenshots
 
-**TODO:** API key page (key hidden), a match built by Gemini, a workout, a weekly plan and a safety stop.
+Taken from the live app and Google AI Studio on 30 December 2026. The player and the opponent are made up.
 
-<img src="docs/screenshots/phone.jpg" alt="The match on a phone" width="260">
+| API key, masked | A match built by Gemini | A workout with a knee injury |
+|:-:|:-:|:-:|
+| <img src="docs/screenshots/api_key.jpg" alt="Google AI Studio showing only the last four characters of the key" width="260"> | <img src="docs/screenshots/gemini_match.jpg" alt="Three choices in a match Gemini wrote for a described opponent" width="260"> | <img src="docs/screenshots/workout.jpg" alt="A workout with a warning to keep to pain-free movement" width="260"> |
+| **A weekly plan** | **A safety stop** | **The match on a phone** |
+| <img src="docs/screenshots/week.jpg" alt="The first day of a seven-day tournament plan" width="260"> | <img src="docs/screenshots/safety.jpg" alt="A head knock stops the plan and sends the player to a doctor" width="260"> | <img src="docs/screenshots/phone.jpg" alt="The match on a phone" width="260"> |
 
 ## 8. Run it yourself
 
