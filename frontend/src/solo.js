@@ -3,7 +3,7 @@ import { h, button, blank, area, dots } from './ui.js';
 import { Sound } from './sound.js';
 import { Action, playable, inOrder } from './action.js';
 import { opening, enter, football } from './match.js';
-import { agree } from './club.js';
+import { agree, connect } from './club.js';
 
 const wait = s => new Promise(r => setTimeout(r, s * 1000));
 const clockOf = app => app.pick.clock ?? 8;
@@ -18,7 +18,7 @@ export function front(app) {
 export function rivals(app, mode) {
   const best = app.pick.best || {}, list = app.catalogue.ready;
   app.show('page', { nav: 'Match' }, h('div.q', h('h1', 'Who are you facing?'), h('div.rivals', list.map(r => h('button.rival', { type: 'button', onclick: () => start(app, r, mode) }, h('b', r.opponent), h('span', r.notes), !mode && best[r.opponent] != null && h('small', `Best: ${best[r.opponent]} of 5`)))),
-    h('div.row', mode ? button('Use your own fixture', 'text', () => opening(app)) : app.live && button('Describe your own opponent', 'text', () => own(app)), button('Back', 'text', () => front(app)))));
+    h('div.row', mode ? button('Use your own fixture', 'text', () => opening(app)) : (app.live || app.link) && button('Describe your own opponent', 'text', () => app.live ? own(app) : connect(app, () => own(app), () => rivals(app))), button('Back', 'text', () => front(app)))));
 }
 
 // Gemini writes a new match from a few words. This is the only part of solo play that sends anything.

@@ -75,6 +75,7 @@ input.name, input.num { width: min(92vw, 13em); text-align: center; background: 
 dialog { margin: auto; width: min(440px, calc(100vw - 40px)); padding: 28px; border: 0; border-radius: 24px; background: #fff; color: #0a0c0f; --btn: #0a0c0f; --btnink: #fff; box-shadow: 0 30px 80px #0009; } dialog[open] { display: grid; gap: 14px; } dialog::backdrop { background: #030405b8; } dialog h2 { font-size: 27px; } dialog .row { margin-top: 8px; }
 .toast { position: absolute; z-index: 9; left: 50%; bottom: 110px; translate: -50% 0; width: max-content; max-width: calc(100vw - 40px); padding: 15px 24px; border-radius: 20px; background: #fff; color: #0a0c0f; font-weight: 600; box-shadow: 0 12px 40px #0008; }
 
+.q .key { font-size: clamp(26px, 4.4vh, 44px); width: min(100%, 15em); letter-spacing: -.01em; } .q a { color: inherit; font-weight: 650; text-underline-offset: 4px; }
 @media (max-width: 1180px) { .app .print { right: -4vw; top: 40%; } .app .print .name { display: none; } .app .print span.num { background: none; color: var(--sunk); opacity: .55; font-size: min(84vh, 118vw) !important; letter-spacing: -.06em; } .app .print span.two { font-size: min(64vh, 84vw) !important; } }
 
 /* ---- phones ---- */

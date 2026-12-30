@@ -2,7 +2,7 @@
 import { h, button, dots, word, area, blank, day, shortDate, until, when, save, uid } from './ui.js';
 import { Sound } from './sound.js';
 import { poster } from './poster.js';
-import { agree, problem } from './club.js';
+import { agree, connect, problem } from './club.js';
 import { editPlayer } from './squad.js';
 import { Solo, front, rivals, drill } from './solo.js';
 
@@ -28,7 +28,7 @@ export function opening(app, player) {
   if (!squad.length) return say('Match rehearsal is for football.', 'Coach works for every sport.', button('Open Coach', 'go', () => app.go('coach')));
   if (!fixture) return say('Who do you play next?', null, [button('Add a match', 'go', () => editMatch(app)), button('Try a sample match', 'text', () => walk(app, who))]);
   const asked = who.age < 18 ? 'Five moments, no clock.' : `Five moments, ${clock ? `${clock} seconds each` : 'no clock'}.`;
-  say([`${fixture.opponent} ${when(fixture.date)}. `, h('span.ask-ready', `Is ${who.name} ready?`)], app.live ? asked : 'Gemini is not connected, so this plays a sample match.', [button('Walk out', 'go', () => walk(app, who, app.live && fixture)), button('Change', 'text', () => setup(app))], due && button(`How did ${due.opponent} go?`, 'text small', () => result(app, due)));
+  say([`${fixture.opponent} ${when(fixture.date)}. `, h('span.ask-ready', `Is ${who.name} ready?`)], app.live ? asked : 'Gemini is not connected, so this plays a sample match.', [button('Walk out', 'go', () => walk(app, who, app.live && fixture)), button('Change', 'text', () => setup(app)), !app.live && app.link && button('Connect Gemini', 'text', () => connect(app, () => opening(app), () => opening(app)))], due && button(`How did ${due.opponent} go?`, 'text small', () => result(app, due)));
 }
 
 // Build the match while the player waits, then walk out

@@ -4,7 +4,7 @@
 
 > **Draft.** Every line marked **TODO** needs real evidence or your own words. Delete this note when none are left.
 
-- Live app: **TODO**
+- Live app: https://coachbot-matchday.streamlit.app
 - Main script: [app.py](app.py)
 
 ![The opening: the player waits in the tunnel](docs/screenshots/home.jpg)
@@ -59,7 +59,7 @@ Tapping the club's name opens its colours, the privacy notes and the delete butt
 |---|---|
 | [app.py](app.py) | Streamlit page. Holds the API key and passes requests on |
 | [service.py](service.py) | Checks each request, applies the safety rules, asks Gemini and scores matches |
-| [prompts.py](prompts.py), [gemini_client.py](gemini_client.py), [safety.py](safety.py) | Prompts, Gemini calls and safety checks |
+| [prompts.py](prompts.py), [gemini_client.py](gemini_client.py), [replies.py](replies.py), [safety.py](safety.py) | Prompts, Gemini calls, answer checks and safety checks |
 | [limits.py](limits.py) | Caps Gemini requests on a public link: 12 in ten minutes for one visitor, 200 a day for everyone |
 | [moments.py](moments.py), [match_engine.py](match_engine.py) | The football situations and where 22 players stand |
 | [ready_matches.json](ready_matches.json) | Three matches Gemini wrote from invented scouting notes, chosen from several so that the best choice differs between opponents. `ends` was added with an AI coding assistant where an ending had to fit Gemini's text |
@@ -67,6 +67,7 @@ Tapping the club's name opens its colours, the privacy notes and the delete butt
 | [scripts/ready.py](scripts/ready.py) | Asks Gemini for new candidates for both files |
 | [plays.js](frontend/src/plays.js), [action.js](frontend/src/action.js) | What the players and ball do after each choice: 34 endings for the five midfield moments. These were scripted in code with an AI coding assistant. The app's Gemini model does not control them |
 | [frontend/src](frontend/src) | The screens and the 3D match, built into `static` |
+| [frontend/web](frontend/web), [scripts/build_web.py](scripts/build_web.py) | The github.io version |
 
 The stadium is made in code. The players' bodies, faces and recorded movements come from Microsoft Rocketbox (see section 8). There are no real clubs.
 
@@ -283,7 +284,7 @@ Keyword checks can miss unusual wording, so an adult must read every plan.
 
 ## 6. Testing and tuning
 
-**Automated tests:** 171 tests cover prompts, safety rules, error handling, every request the screens can make, and all 30 moments against every opponent shape. They use a fake Gemini, so they test the code and not the quality of the answers.
+**Automated tests:** 175 tests cover prompts, safety rules, error handling, every request the screens can make, and all 30 moments against every opponent shape. They use a fake Gemini, so they test the code and not the quality of the answers.
 
 **Real Gemini tests** are run with `scripts/tune.py` and saved in `results/`. The first run was on 24 December 2026 with `gemini-3.1-flash-lite`: 40 test cases, all completed. One had to be run again after reaching Gemini's per-minute limit. 36 of the 40 answers took under 10 seconds. The slowest took 82 seconds, because a stalled request was only tried again after 60 seconds.
 
@@ -340,6 +341,8 @@ The screens are already built in `static`. To change them, edit `frontend/src`, 
 **Third-party work:** the players' bodies, faces, walking and running are not original. They come from [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) (MIT licence, notice in [static/THIRD_PARTY.txt](static/THIRD_PARTY.txt)). The original kit and sponsor were removed, and the app draws each club's colours, pattern and numbers. The scripts that converted the models are in [frontend/tools](frontend/tools).
 
 To deploy, connect the repository to Streamlit Community Cloud, choose `app.py` and Python 3.12, and add `GEMINI_API_KEY` under Secrets.
+
+**On github.io:** https://kirtandabhii.github.io/coachbot-ai/ has the same screens. GitHub Pages only serves files, so it cannot run Streamlit or keep a key secret. There, [Pyodide](https://pyodide.org) runs the same Python rules in the visitor's browser, and each visitor connects their own Gemini key. The key stays in their tab and is sent only to Google. The three ready opponents need no key. `npm run web` builds this version into `_site`, which is published on the `gh-pages` branch.
 
 ## 9. Limits and reflection
 

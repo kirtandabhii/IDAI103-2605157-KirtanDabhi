@@ -2,7 +2,7 @@
 import { h, button, word, blank, area, markdown, pieces, shortDate, today, uid, save } from './ui.js';
 import { football } from './match.js';
 import { editPlayer } from './squad.js';
-import { agree } from './club.js';
+import { agree, connect } from './club.js';
 
 const TOOLS = { // where each tool lives, and the one question that shapes it. A list with no question skips it.
   Train: { drill: ['Match drill'], workout: ['Full session', 'How long have you got?', 'minutes', [20, 30, 45, 60, 90]], warmup: ['Warm-up', 'How long is the session after it?', 'minutes', [30, 45, 60, 90]], countdown: ['Tournament week', 'What are you getting ready for?', 'detail', ['A school tournament', 'A cup match', 'A trial']], nokit: ['Small space, no kit', 'Where will you train?', 'detail', ['A small room', 'A garden or yard', 'A corridor']] },
@@ -73,7 +73,7 @@ function check(app, q) {
   if (q.t.food) { add(word(c.diet, q.health.diet, v => { q.health.diet = v; }, 'Diet'), '. No ', text(q.health.allergies, { 'aria-label': 'Allergies', maxlength: 200, placeholder: 'allergies to avoid' }, v => { q.health.allergies = v; })); add(text(q.health.calories || '', { type: 'number', min: 0, max: 6000, step: 100, 'aria-label': 'Daily calorie goal', placeholder: 'No calorie goal' }, v => { q.health.calories = Number(v) || 0; }), ' kcal a day'); }
   if (q.health.injuries && !q.t.food) add(q.health.injuries, ', ', word([['', 'not cleared by a doctor'], ['1', 'cleared by a doctor']], q.health.cleared ? '1' : '', v => { q.health.cleared = !!v; }, 'Medical clearance'), '.');
   if (q.detail) add(text(q.detail, { 'aria-label': 'About', maxlength: 200 }, v => { q.detail = v; })); if (!q.drill) add(text(q.prefs.goal, { 'aria-label': 'Goal', maxlength: 200, placeholder: 'Add a goal, if there is one' }, v => keep(app, q, 'goal', v)));
-  page(app, h('h1', q.drill ? `Fix \u201c${q.drill.result.gap_title}\u201d` : `${spec(q.id)[0]} for ${q.p.name}`), h('div.brief', bits), app.live ? null : h('p.warn', 'Gemini is not connected, so this cannot be written yet. Add GEMINI_API_KEY to this app\u2019s secrets.'), h('div.row', button('Write it', app.live ? 'go' : 'go faint', () => ask(app, q)), back(app, () => coach(app))));
+  page(app, h('h1', q.drill ? `Fix \u201c${q.drill.result.gap_title}\u201d` : `${spec(q.id)[0]} for ${q.p.name}`), h('div.brief', bits), app.live || app.link ? null : h('p.warn', 'Gemini is not connected, so this cannot be written yet. Add GEMINI_API_KEY to this app\u2019s secrets.'), h('div.row', !app.live && app.link ? button('Connect Gemini to write it', 'go', () => connect(app, () => check(app, q), () => check(app, q))) : button('Write it', app.live ? 'go' : 'go faint', () => ask(app, q)), back(app, () => coach(app))));
 }
 async function ask(app, q) {
   if (app.live && !app.store.data.agreed18) return agree(app, () => ask(app, q)); const began = performance.now(), clock = h('p', 'Gemini is writing it.'), tick = setInterval(() => { if (!clock.isConnected) return clearInterval(tick); clock.textContent = `Gemini is writing it. ${Math.round((performance.now() - began) / 1000)} seconds.`; }, 1000);

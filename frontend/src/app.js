@@ -24,7 +24,7 @@ class App {
   }
 
   update({ data, setTriggerValue }) {
-    this.send = setTriggerValue; this.live = data.live; const first = !this.catalogue; this.catalogue = data.catalogue;
+    this.send = setTriggerValue; this.live = data.live; this.link = data.connect; /* only on github.io, where visitors bring their own key */ const first = !this.catalogue; this.catalogue = data.catalogue;
     const reply = data.reply, job = reply && this.waiting.get(reply.id); if (job) { this.waiting.delete(reply.id); clearTimeout(job.timer); reply.ok ? job.done(reply) : job.fail(Object.assign(Error(reply.reasons.join(' ')), { reasons: reply.reasons })); }
     if (first) { this.root.style.setProperty('--cloth', cloth()); this.first(); }
   }
@@ -49,7 +49,7 @@ class App {
   // ---- screens ----
   // Every screen is one call. Pages and shirts are cloth, everything else is the pitch.
   show(name, { nav, club: tag, cloth: soft = name === 'page', turn, bright, who = nav === 'Coach' ? this.store.player(this.pick.player) : null } = {}, ...kids) {
-    this.shown++; this.turning = turn; this.root.dataset.at = name; this.root.classList.toggle('cloth', soft); if (this.ui.contains(this.root.getRootNode().activeElement)) this.ui.focus({ preventScroll: true });
+    this.shown++; if (nav === 'Coach') this.link?.warm(); this.turning = turn; this.root.dataset.at = name; this.root.classList.toggle('cloth', soft); if (this.ui.contains(this.root.getRootNode().activeElement)) this.ui.focus({ preventScroll: true });
     const { club: c, demo } = this.store.data, links = nav == null ? null : h('nav', { 'aria-label': 'Main' }, PLACES.map(([t, go]) => button(t, nav === t ? 'on' : '', async () => { this.play?.close(); await this.canvas(); go(this); }, { 'aria-current': nav === t ? 'page' : null })));
     const print = who && soft && (name === 'page' || name === 'open') && h('div', { class: `print ${bright ? 'bright' : ''}`, 'aria-hidden': 'true' }, h('span.name', who.name), h('span.num', { class: `num ${who.shirt > 9 ? 'two' : ''}` }, String(who.shirt))); // whose shirt this is
     this.ui.replaceChildren(...[print, tag && button([c.name, demo && h('small', 'Example club')], 'club', () => club(this), { 'aria-label': `${c.name}, club settings` }), ...kids.flat(9), links].filter(Boolean)); if (this.shown > 1 && !this.ui.contains(this.root.getRootNode().activeElement)) this.ui.focus({ preventScroll: true });
